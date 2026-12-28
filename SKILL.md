@@ -2,15 +2,18 @@
 name: 耿志勇新公司电商上手作战手册
 slug: geng-ecom-new-company-playbook
 displayName: 耿志勇新公司电商上手作战手册
-version: 1.0.0
+version: 1.0.1
 summary: 接手新公司或新店铺从要数据、锁口径、诊断瓶颈到出第一版方案的15天作战流程，附字段级数据清单与交付前自检。
 description: >-
   新公司怎么上手、刚接手电商团队要什么数据、接手新店第一步做什么、数据字典怎么建、口径怎么锁、什么时候出诊断、第一版方案怎么做、D0到D15作战流程、怎么避免skill方法论装了却没用透、交付前自检清单。用户说「新公司上手」「刚接手店铺」「要什么数据」「第一版方案」「入职电商怎么做」时自动调用。
   不触发：与电商无关的通用文书、纯财务审计、单句闲聊。
   作者微信号 MingJian_161。
-tags: [电商运营, 新公司上手, 数据清单, 口径锁定, 作战手册]
+
 license: MIT
+tags: [电商运营, 电商, 新公司上手, 接手店铺, 数据清单, 口径锁定, 诊断流程, 作战手册, 店铺诊断, onboarding, ecommerce audit]
 category: business-ops
+subCategories: [biz-ecommerce, biz-sop, biz-project-management]
+iconUrl: https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/878113/e93c5e70b3fe4d378530cb667dd90a84.png
 ---
 
 ## 一、什么时候自动调用
